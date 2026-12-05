@@ -1,10 +1,10 @@
 {
   "user": "Fanfulla",
-  "generated_at": "2026-12-04T05:12:53Z",
+  "generated_at": "2026-12-05T13:18:56Z",
   "totals": {
     "repos": 7,
-    "stars": 110,
-    "forks": 17
+    "stars": 111,
+    "forks": 18
   },
   "repos": {
     "Fanfulla": {
@@ -13,7 +13,7 @@
       "stars": 1,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-03",
+      "pushed_at": "2026-12-04",
       "npm": null
     },
     "KoboOfflineBackup": {
@@ -28,8 +28,8 @@
     "MCP_Trenitalia": {
       "name": "MCP_Trenitalia",
       "url": "https://github.com/Fanfulla/MCP_Trenitalia",
-      "stars": 7,
-      "forks": 0,
+      "stars": 8,
+      "forks": 1,
       "language": "Python",
       "pushed_at": "2026-09-27",
       "npm": null
@@ -52,7 +52,7 @@
       "pushed_at": "2026-09-01",
       "npm": {
         "package": "lupin-code",
-        "downloads_30d": 130
+        "downloads_30d": 163
       }
     },
     "pokedex_CLI_ASCII": {
