@@ -1,9 +1,9 @@
 {
   "user": "Fanfulla",
-  "generated_at": "2026-12-12T19:38:38Z",
+  "generated_at": "2026-12-13T19:03:53Z",
   "totals": {
     "repos": 7,
-    "stars": 111,
+    "stars": 110,
     "forks": 18
   },
   "repos": {
@@ -13,7 +13,7 @@
       "stars": 1,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-12",
       "npm": null
     },
     "KoboOfflineBackup": {
@@ -37,7 +37,7 @@
     "OCR-buddy": {
       "name": "OCR-buddy",
       "url": "https://github.com/Fanfulla/OCR-buddy",
-      "stars": 57,
+      "stars": 56,
       "forks": 11,
       "language": "TypeScript",
       "pushed_at": "2026-09-27",
@@ -52,7 +52,7 @@
       "pushed_at": "2026-09-01",
       "npm": {
         "package": "lupin-code",
-        "downloads_30d": 159
+        "downloads_30d": 150
       }
     },
     "pokedex_CLI_ASCII": {
