@@ -1,9 +1,9 @@
 {
   "user": "Fanfulla",
-  "generated_at": "2026-12-23T11:28:14Z",
+  "generated_at": "2026-12-24T11:28:02Z",
   "totals": {
     "repos": 7,
-    "stars": 111,
+    "stars": 112,
     "forks": 18
   },
   "repos": {
@@ -13,13 +13,13 @@
       "stars": 1,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-22",
+      "pushed_at": "2026-12-23",
       "npm": null
     },
     "KoboOfflineBackup": {
       "name": "KoboOfflineBackup",
       "url": "https://github.com/Fanfulla/KoboOfflineBackup",
-      "stars": 9,
+      "stars": 10,
       "forks": 0,
       "language": "TypeScript",
       "pushed_at": "2026-09-27",
@@ -52,7 +52,7 @@
       "pushed_at": "2026-09-01",
       "npm": {
         "package": "lupin-code",
-        "downloads_30d": 289
+        "downloads_30d": 279
       }
     },
     "pokedex_CLI_ASCII": {
